@@ -1,3 +1,4 @@
+
 # 🧠 Brain Tumor Detection Using Deep Learning (CNN)
 
 A Deep Learning-based web application that uses a Convolutional Neural Network (CNN) to classify brain MRI images into four categories:
@@ -28,7 +29,6 @@ The application provides an interactive Streamlit interface where users can uplo
 - 🖼️ Pillow
 - 🔗 Git & GitHub
 
-
 ## 📂 Project Structure
 
 ```text
@@ -58,6 +58,10 @@ The project uses a trained Convolutional Neural Network (CNN) to classify brain 
 - Normalizes pixel values before prediction.
 - Uses the trained CNN model to predict the category and confidence score.
 
+### 📊 Model Performance
+
+- **Evaluation Accuracy:** 71.25%
+
 ## 🔮 Future Enhancements
 
 - 📁 Add support for DICOM MRI images.
@@ -68,5 +72,5 @@ The project uses a trained Convolutional Neural Network (CNN) to classify brain 
 - 📱 Improve the interface for mobile users.
 
 ## 👩‍💻 Author
-  **Dhruvisha Vaghela**
 
+**Dhruvisha Vaghela**
